@@ -8,3 +8,7 @@ Git saves our work to keep the files that we staged and committed. That way, we 
 
 ###December 06, 2026
 Line written on notes-a
+
+### December 07, 2026
+Line written on notes-b.
+
