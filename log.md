@@ -4,3 +4,6 @@ Commit is when we permanently save our staged changes (changes we are sure we wa
 
 ### December 03, 2026
 Git saves our work to keep the files that we staged and committed. That way, we can always find older versions of our file or entire directory and revert to that version whenever needed.
+
+### December 07, 2026
+Line written on notes-b.
